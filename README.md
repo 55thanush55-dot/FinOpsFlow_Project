@@ -3,4 +3,7 @@
 1.I have created combined Cloud billing dataset of sample AWS and Azure billing csv datasets.
 
 2.I prepared identified missing and null values, checked duplicate records, Investigating zero and negative costs.
+
 3. I checked consumed quantity and consumed unit , identifying incorrect data types and removed completely empty columns where appropriate.
+
+4. I prepared a Excel workbook preparation which is consists of Aws dataset sheet, Azure dataset sheet and Combined dataset. 
