@@ -1,6 +1,6 @@
 # FinOpsFlow_Project
-...
-1.I have created combined Cloud billing dataset of sample AWS and Azure billing csv datasets.
+
+1. I have created combined Cloud billing dataset of sample AWS and Azure billing csv datasets.
 
 2.I prepared identified missing and null values, checked duplicate records, Investigating zero and negative costs.
 
@@ -9,3 +9,5 @@
 4. I prepared a Excel workbook preparation which is consists of Aws dataset sheet, Azure dataset sheet and Combined dataset.
 
 5. I defined the important KPIs for dashboard such as Total Cloud Cost, AWS Cost and Azure Cost etc.
+
+6. I prepared the dashboard structure and Visualisation plan.
