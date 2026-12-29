@@ -2,7 +2,7 @@
 
 1. I have created combined Cloud billing dataset of sample AWS and Azure billing csv datasets.
 
-2.I prepared identified missing and null values, checked duplicate records, Investigating zero and negative costs.
+2. I prepared identified missing and null values, checked duplicate records, Investigating zero and negative costs.
 
 3. I checked consumed quantity and consumed unit , identifying incorrect data types and removed completely empty columns where appropriate.
 
@@ -11,3 +11,5 @@
 5. I defined the important KPIs for dashboard such as Total Cloud Cost, AWS Cost and Azure Cost etc.
 
 6. I prepared the dashboard structure and Visualisation plan.
+
+7. The planned visuals are KPI cards, AWS vs Azure cost comparison, cloud spending analysis, Service-wise cost analysis and Daily cost trend. 
