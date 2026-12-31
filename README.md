@@ -15,3 +15,5 @@
 7. The planned visuals are KPI cards, AWS vs Azure cost comparison, cloud spending analysis, Service-wise cost analysis and Daily cost trend.
 
 8. I worked on the Imported combined AWS and Azure datasets, Connected and checked the data model.
+
+9. I worked on Create KPI cards, configured cost calculations .
