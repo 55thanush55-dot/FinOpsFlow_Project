@@ -17,3 +17,5 @@
 8. I worked on the Imported combined AWS and Azure datasets, Connected and checked the data model.
 
 9. I worked on Create KPI cards, configured cost calculations .
+
+10. I worked on Improved dashboard formatting and visual appearance .
