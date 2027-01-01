@@ -19,3 +19,7 @@
 9. I worked on Create KPI cards, configured cost calculations .
 
 10. I worked on Improved dashboard formatting and visual appearance .
+
+11. I worked on Investigated missing values and incorrect KPI outputs.
+
+    
