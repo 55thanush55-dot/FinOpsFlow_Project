@@ -22,4 +22,6 @@
 
 11. I worked on Investigated missing values and incorrect KPI outputs.
 
+12. I worked on KPI Development like Total Cloud cost, AWS cost, Azure cost, Total Resource and Negative Cost .
+
     
